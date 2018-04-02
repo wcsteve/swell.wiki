@@ -3,7 +3,7 @@
 ## Functional Componenent Hierarchy
  
 * Root
-  * App
+  * ```App```
     * Header
     * MainPage
     * Footer
