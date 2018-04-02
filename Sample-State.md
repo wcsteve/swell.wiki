@@ -23,6 +23,7 @@
           1:  {
               id: 1,
               title: "Generic Title Here",
+              description: "Run more, or bike more, either one",
               start_point: [237.99999999, 27.99999999],
               end_point: [230.99999999, 27.99999999],
               elevation_change: 756,
@@ -34,6 +35,7 @@
           1:  {
               id: 2,
               title: "Generic Title2 Here",
+              description: "I wish this app could handle other sports",
               start_point: [237.99999999, 27.99999999],
               end_point: [230.99999999, 27.99999999],
               elevation_change: 756,
