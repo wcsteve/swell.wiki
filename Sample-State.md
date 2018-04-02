@@ -52,6 +52,7 @@
               date: 6/17/23,
               time: 00:60:37,
               route_id: 6,
+              activity_type: "running",
               user_id: 6,
               created_at: "Mon, 1 January 2017 09:39:47"
           }
@@ -60,6 +61,7 @@
               date: 6/06/16,
               time: 06:06:07,
               route_id: 4,
+              activity_type: "biking",
               user_id: 2,
               created_at: "Mon, 1 January 2017 09:39:47"
           }
