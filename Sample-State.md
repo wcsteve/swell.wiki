@@ -1,6 +1,7 @@
 ```Javascript
 {
   entities: {
+
       users: {
           1: {
               id: 1,
@@ -17,6 +18,7 @@
               profile_icon: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
       }
     },
+
     routes: {
           1:  {
               id: 1,
@@ -41,35 +43,41 @@
               type: "run"
           }
     }
+
     workouts: {
           1:  {
               title: "Running buzzwords: muscle tone, muscle confusion, target belly fat, fat burning zone, pr",
               date: 6/17/23,
               time: 00:60:37,
               route_id: 6,
-              user_id: 6
+              user_id: 6,
+              created_at: "Mon, 1 January 2017 09:39:47"
           }
           2:  {
               title: "HIIT, eat bananas to beat cramps",
               date: 6/06/16,
               time: 06:06:07,
               route_id: 4,
-              user_id: 2
+              user_id: 2,
+              created_at: "Mon, 1 January 2017 09:39:47"
           }
-
     }
   },
+
   ui: {
   },
+
   errors: {
       login: ["Invalid Credentials"],
       workoutForm: ["Workout title cannot be blank"],
       routeForm: ["Route title cannot be blank"],
   },
+
   session: {
       id: 1,
       username: "its_swell_good",
       profile_icon: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
   }
+
 }
 ```
