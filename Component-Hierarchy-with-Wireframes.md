@@ -4,51 +4,56 @@
  
 * Root
   * ```App```
-    * Header
-    * MainPage
-    * Footer
+    * ```Header```
+    * ```MainPage```
+    * ```Footer```
 
 ## Header
-
-* Logo
-* Splash NavBar Container
-  * Components:
-    * SessionButtonContainer
-    * SessionButtons
-* Site NavBar Container
-  * Components:
-    * SiteNavButtonContainer
-    * SiteNavBarButtons
-    * DropDownButtonContainer
-    * DropDownButtons
+* ```HeaderContainer```
+  * ```Logo```
+  * ```Splash NavBar Container```
+    * Components:
+      * ```SessionButtonsList```
+      * ```SessionButtonItem```
+  * Site NavBar Container
+    * Components:
+      * ```SiteNavButtonsList```
+      * ```SiteNavBarButton```
+      * ```DropDownButtonList```
+      * ```DropDownButtonItem```
 
 ## Footer
-* Footer Container
+* ```FooterContainer```
   * Components:
-    * ContactLinks
+    * ```ContactIcons```
 
 
 ## New Session
-* SessionFormContainer
-  * SessionForm
+* ```SessionFormContainer```
+  * Components:
+    * ``SessionForm``
 
 
 ## Create User
-* UserFormContainer
-  * UserForm
+* ```UserFormContainer```
+  * Components:
+    * ```UserForm```
 
 ## Activity Feed
 * ProfileContainer
-  * ProfileImageComponent
-  * ProfileInfoComponent
+  * Components:
+    * ProfileImageComponent
+    * ProfileInfoListComponent
 * WorkOutWidgetContainer
-  * WeeklyViewComponent
-  * WeeklyActivitListComponent
-  * ProgressBarComponent
+  * Components:
+    * WeeklyViewComponent
+    * WeeklyActivitListComponent
+    * ProgressBarComponent
 * OverallStatsContainer
 * WorkOutFeedContainer
-  * WorkOutListComponent
-    * WorkOutListItemComponent
+  * Components:
+    * WorkOutListComponent
+      * WorkOutListItemComponent
 
 
 ## Routes
