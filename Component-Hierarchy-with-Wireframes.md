@@ -14,13 +14,13 @@
   * ```Splash NavBar Container```
     * Components:
       * ```SessionButtonsList```
-      * ```SessionButtonItem```
+        * ```SessionButtonItem```
   * Site NavBar Container
     * Components:
       * ```SiteNavButtonsList```
-      * ```SiteNavBarButton```
+        * ```SiteNavBarButton```
       * ```DropDownButtonList```
-      * ```DropDownButtonItem```
+        * ```DropDownButtonItem```
 
 ## Footer
 * ```FooterContainer```
@@ -40,44 +40,65 @@
     * ```UserForm```
 
 ## Activity Feed
-* ProfileContainer
+* ```ProfileContainer```
   * Components:
-    * ProfileImageComponent
-    * ProfileInfoListComponent
-* WorkOutWidgetContainer
+    * ```ProfileImage```
+    * ```ProfileInfoList```
+      * ```ProfileInfoListItem```
+* ```WorkOutWidgetContainer```
   * Components:
-    * WeeklyViewComponent
-    * WeeklyActivitListComponent
-    * ProgressBarComponent
-* OverallStatsContainer
-* WorkOutFeedContainer
+    * ```WeeklyViewChart```
+    * ```WeeklyActivitList```
+      * ```WeeklyActivityListItem```
+    * ```ProgressBar```
+* ```OverallStatsContainer```
+* ```WorkOutFeedContainer```
   * Components:
-    * WorkOutListComponent
-      * WorkOutListItemComponent
+    * ```WorkOutFeedList```
+      * ```WorkOutFeedListItem```
+        * ```Profile Icon```
+        * ```WorkOutStats```
+        * ```RouteMapImage```
+        * ```WorkOutCommentList```
+          * ```WorkOutCommentListItem```
+        * ```WorkOutCommentButtonList```
+          * ```WorkOutCommentButtonListItem```
+
 
 
 ## Routes
-* RouteHeader Component
-* RouteListComponent
-  * RouteListItem Component
+* ```Route Container```
+  * Components: 
+    * ``RouteHeader```
+      * ```LinktoCreateRoute```
+    * ```RouteList```
+      * ```RouteListItem```
+        * ```RouteImage```
+        * ```RouteListItemTitle```
+        * ```RouteStatList```
+          * ```RouteStatListItem```
+        * ```RouteCreatedDate```
 
 ## Create New Route
-* RouteCreateContainer
-  * MapButtonBar Component
-  * MapIconComponent
-    * SettingsToggleComponent
-    * RouteListToggleComponent
-    * InfoToggleComponent
-  * RouteDetailComponent
-  * SaveRouteFormComponent
+* ```RouteCreateContainer```
+  * Components: 
+    * ```MapButtonBar```
+    * ```MapOverLay```
+    * ```MapIcon```
+      * ```SettingsToggle```
+      * ```RouteListToggle```
+      * ```InfoToggle```
+    * ```RouteDetail```
+    * ```SaveRouteForm```
 
 
 ## Workout Log
-* WorkoutLogContainer
-  * TrainingLogHeaderComponent
-  * WeeklyTrainingComponent:
-    * StatTotalComponent
-    * WorkOutDaysListComponent
-    * WorkoutDayItemComponent:
-      * WorkoutDayDetailComponent
-  * WorkoutLogFormComponent
+* ```WorkoutLogContainer```
+  * Components:
+    * ```TrainingLogHeader```
+    * ```WeeklyTraining```
+      * ```StatTotal```
+      * ```WorkOutDaysList```
+      * ```WorkoutDayItem```
+        * ```WorkoutDayDetail```
+    * ```WorkoutLogForm```
