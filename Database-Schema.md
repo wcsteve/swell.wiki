@@ -10,7 +10,12 @@
 |`password_digest` |	string	 | not null |
 |`session_token`   |	string	 |not null, indexed, unique|
 |`created_at`      |datetime   |  not null |
-|`updated_at`	 | datetime   |not null
+|`updated_at`	 | datetime   |not null |
+
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+* `user` `has_many :routes`
+* `user` `has_many :workouts`
 
 ## `routes`
 | column name   | data type     | details  |
@@ -25,6 +30,9 @@
 |`elevation` |	integer| 	not null|
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
+* index on `user_id`
+* `route` `belongs_to :user`
+* `route` `has_many :workouts`
 
 ## `workouts`
 | column name   | data type     | details  |
@@ -34,6 +42,15 @@
 |`title` | string| not null|
 |`route_id`| integer | not null, indexed, foreign key |
 |`activity_type` |	string |	not null|
+|`time` |	integer |	not null|
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
+
+* `workout` `belongs_to :user`
+* `workout` `belongs_to :route`
+* `workout` `has_one :distance through: :route`
+* `workout` `has_one :elevation through: :route`
+
+
+
 
