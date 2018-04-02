@@ -10,6 +10,7 @@
 
 ## API Endpoints
 ### HTML
+* ```GET /staticpage#root```
 
 ### users
 * ```POST /api/users``` - signs up new user
