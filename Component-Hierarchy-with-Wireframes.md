@@ -112,3 +112,7 @@
     * ```WorkoutLogForm```
 ![alt text](https://i.imgur.com/hd5ws2q.png)
 ![alt text](https://i.imgur.com/ehNT2Fn.png)
+
+
+
+[Wireframes Link](https://imgur.com/gallery/SzfPm)
