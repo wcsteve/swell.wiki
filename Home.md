@@ -3,8 +3,7 @@ Welcome to the swell wiki!
 # Swell Proposal
 
 + [MVP list](mvp-list)
-+ [Database Schema](database-schema)
-+ [Routes](routes)
++ [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
 + [Sample State](sample-state)
-+ [Component Hierarchy with Wireframs](component-hierarchy-with-wireframes)
-+ [Wireframes](wireframs)
++ [Routes](routes)
++ [Database Schema](database-schema)
