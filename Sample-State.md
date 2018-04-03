@@ -31,6 +31,7 @@
               estimatedDuration: 23.7
               userId: 1,
               type: "run"
+              mapImg:
           },
           2:  {
               id: 2,
@@ -43,6 +44,7 @@
               estimatedDuration: 23.7
               userId: 2,
               type: "run"
+              mapImg:
           }
     }
 
