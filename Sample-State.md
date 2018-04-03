@@ -6,16 +6,16 @@
           1: {
               id: 1,
               username: 'its_swell_good',
-              workout_ids: [1, 2],
-              route_ids: [1],
-              profile_icon: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
+              workoutIds: [1, 2],
+              routeIds: [1],
+              iconImgUrl: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
           }
           2: {
               id: 2,
               username: 'blue_macaw_is_an_original_username',
-              workout_ids: [2, 3, 5, 7],
-              route_ids: [1, 1, 2, 3, 5, 8],
-              profile_icon: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
+              workoutIds: [3],
+              routeIds: [2],
+              iconImgUrl: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
       }
     },
 
@@ -24,46 +24,58 @@
               id: 1,
               title: "Generic Title Here",
               description: "Run more, or bike more, either one",
-              start_point: [237.99999999, 27.99999999],
-              end_point: [230.99999999, 27.99999999],
-              elevation_change: 756,
+              startPoint: [237.99999999, 27.99999999],
+              endPoint: [230.99999999, 27.99999999],
+              elevationChange: 756,
               distance: 2.3,
-              estimated_duration: 23.7
-              user_id: 1,
+              estimatedDuration: 23.7
+              userId: 1,
               type: "run"
           },
-          1:  {
+          2:  {
               id: 2,
               title: "Generic Title2 Here",
               description: "I wish this app could handle other sports",
-              start_point: [237.99999999, 27.99999999],
-              end_point: [230.99999999, 27.99999999],
-              elevation_change: 756,
+              startPoint: [237.99999999, 27.99999999],
+              endPoint: [230.99999999, 27.99999999],
+              elevationChange: 756,
               distance: 2.3,
-              estimated_duration: 23.7
-              user_id: 1,
+              estimatedDuration: 23.7
+              userId: 2,
               type: "run"
           }
     }
 
     workouts: {
           1:  {
+              id: 1
               title: "Running buzzwords: muscle tone, muscle confusion, target belly fat, fat burning zone, pr",
               date: 6/17/23,
               time: 00:60:37,
-              route_id: 6,
-              activity_type: "running",
-              user_id: 6,
-              created_at: "Mon, 1 January 2017 09:39:47"
-          }
+              routeId: 6,
+              activityType: "running",
+              userId: 1,
+              createdAt: "Mon, 1 January 2017 09:39:47"
+          },
           2:  {
+              id: 2
               title: "HIIT, eat bananas to beat cramps",
               date: 6/06/16,
               time: 06:06:07,
-              route_id: 4,
-              activity_type: "biking",
-              user_id: 2,
-              created_at: "Mon, 1 January 2017 09:39:47"
+              routeId: 4,
+              activityType: "biking",
+              userId: 1,
+              createdAt: "Mon, 1 January 2017 09:39:47"
+          },
+          3:  {
+              id: 3
+              title: "Calf Crusher",
+              date: 6/026/16,
+              time: 06:06:07,
+              routeId: 4,
+              activityType: "biking",
+              userId: 2,
+              createdAt: "Mon, 1 January 2017 09:39:47"
           }
     }
   },
@@ -80,7 +92,7 @@
   session: {
       id: 1,
       username: "its_swell_good",
-      profile_icon: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
+      profileIcon: "https://c.pxhere.com/photos/05/20/bridge_sea_water_sky_suspension_bridge_nature_lake_landscape-495232.jpg!d"
   }
 
 }
