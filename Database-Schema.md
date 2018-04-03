@@ -6,7 +6,7 @@
 | `id`           | integer | not null, primary key |
 | `username`      | string      |   not null, indexed, unique |
 | `email`         | string      |    not null, unique |
-| `icon_img_url`  | string | |
+| `icon_img_url`  | string | not null |
 |`password_digest` |	string	 | not null |
 |`session_token`   |	string	 |not null, indexed, unique|
 |`created_at`      |datetime   |  not null |
@@ -30,9 +30,11 @@
 |`elevation` |	integer| 	not null|
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
+* `user_id` references `user`
 * index on `user_id`
 * `route` `belongs_to :user`
 * `route` `has_many :workouts`
+* index on `[user_id, title]` `unique: true
 
 ## `workouts`
 | column name   | data type     | details  |
@@ -46,10 +48,12 @@
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
 
+* `user_id` references `user`
 * `workout` `belongs_to :user`
 * `workout` `belongs_to :route`
 * `workout` `has_one :distance through: :route`
 * `workout` `has_one :elevation through: :route`
+* index on `[user_id, title]` `unique: true
 
 
 
