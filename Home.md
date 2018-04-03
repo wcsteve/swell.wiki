@@ -8,5 +8,5 @@ Welcome to the swell wiki!
 + [Routes](routes)
 + [Database Schema](database-schema)
 
-+ [Link](github.com/)
+[Link](https://www.github.com)
 
