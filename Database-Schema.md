@@ -28,6 +28,7 @@
 |`distance` |	integer |	not null |
 |`duration` |	integer |	not null|
 |`elevation` |	integer| 	not null|
+|`map_img` |	???| 	???|
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
 * `user_id` references `user`
@@ -35,6 +36,7 @@
 * `route` `belongs_to :user`
 * `route` `has_many :workouts`
 * index on `[user_id, title]` `unique: true
+
 
 ## `workouts`
 | column name   | data type     | details  |
