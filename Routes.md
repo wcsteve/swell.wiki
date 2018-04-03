@@ -1,28 +1,38 @@
 # Swell Routes
+
+## HTML
+* ```GET /staticpage#root```
+
 ## Frontend Routes
 * ```/``` - homepage
 * ```/login```
 * ```/signup```
 * ```/users/:userId``` - activity feed
-* ```/routes/:userId``` - user routes
+* ```/routes/``` - user routes
 * ```/routes/create``` - create a new route
-* ```/workouts/:userId``` - user workouts
+* ```/workouts/``` - user workouts
 
 ## API Endpoints
-### HTML
-* ```GET /staticpage#root```
 
 ### users
 * ```POST /api/users``` - signs up new user
+* ```GET /api/users/:id``` - returns user info
+
+
+### session
+* ```POST /api/session``` - signs in user
+* ```DELETE /api/session``` - signs out user
 
 ### routes
 * ```GET /api/routes``` - returns user's route
-* ```GET /api/routes/:routeId``` - returns route
-* ```POST /api/routes/:routeId``` - creates route
-* ```DELETE /api/routes/:routeId``` - deletes route
+* ```GET /api/routes/:route_id``` - returns route
+* ```POST /api/routes/:route_id``` - creates route
+* ```PATCH /api/routes/:route_id``` - updates route
+* ```DELETE /api/routes/:route_id``` - deletes route
 
 ### workouts
 * ```GET /api/workouts``` - returns user's workouts
-* ```GET /api/workouts/:routeId``` - returns workout
-* ```POST /api/workouts/:routeId``` - creates workout
-* ```DELETE /api/workouts/:routeId``` - deletes workout
+* ```GET /api/workouts/:workout``` - returns workout
+* ```POST /api/workouts/:workout``` - creates workout
+* ```PATCH /api/workout/:workout``` - updates workout
+* ```DELETE /api/workouts/:workout``` - deletes workout
