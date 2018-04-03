@@ -24,7 +24,7 @@ Swell is a groundbreaking app that pushes its members to reach their fitness goa
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
-### 7. Workout Stats/Totals
+### 7. Workout Stats/Totals (2 Days)
 * Users can analyze their workout stats to track athletic progress
 * Adequate styling
 * Smooth, bug-free navigation
