@@ -5,7 +5,7 @@
 
 ## Frontend Routes
 * ```/``` - homepage
-* ```/login```
+* ```/signin```
 * ```/signup```
 * ```/users/:userId``` - activity feed
 * ```/routes/``` - user routes
