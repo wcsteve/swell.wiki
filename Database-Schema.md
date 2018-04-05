@@ -20,15 +20,21 @@
 ## `routes`
 | column name   | data type     | details  |
 | ------------- |:-------------:| -----:|
-|`id` |	integer	| not null, primary key |
-|`user_id` |	integer |	not null, indexed, foreign key|
-|`title` | string| not null|
-|`description`| string| not null|
-|`mapped_route`| ??? | ??? |
-|`distance` |	integer |	not null |
-|`duration` |	integer |	not null|
-|`elevation` |	integer| 	not null|
-|`map_img` |	???| 	???|
+|`id`           |  integer	| not null, primary key |
+|`user_id`      |	integer |	not null, indexed, foreign key|
+|`title`        | string        | not null|
+|`description`  | string        | not null|
+|`start_lat`     |	float   |	not null |
+|`start_lng`     |	float   |	not null |
+|`end_lat`     |	float   |	not null |
+|`end_lng`     |	float   |	not null |
+|`distance`     |	float   |	not null |
+|`distance_unit`     |	string   |	not null, default: "miles |
+|`duration`     |	string |	not null|
+|`elevation_gain` |	string| 	not null|
+|`elevation_unit` |	string| 	not null|
+|`private` |	boolean| 	not null, default: false|
+|`mapped_route`| text | default: [], array: true|
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
 * `user_id` references `user`
