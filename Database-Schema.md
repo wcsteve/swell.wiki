@@ -23,7 +23,7 @@
 |`id`           |  integer	| not null, primary key |
 |`user_id`      |	integer |	not null, indexed, foreign key|
 |`title`        | string        | not null|
-|`description`  | string        | not null|
+|`description`  | text        | not null|
 |`start_lat`     |	float   |	not null |
 |`start_lng`     |	float   |	not null |
 |`end_lat`     |	float   |	not null |
@@ -42,6 +42,7 @@
 * `route` `belongs_to :user`
 * `route` `has_many :workouts`
 * index on `[user_id, title]` `unique: true
+
 
 
 ## `workouts`
