@@ -1,5 +1,7 @@
 Welcome to the swell wiki!
 
+[Swell](https://swell-.herokuapp.com/#/)
+
 # Swell Proposal
 
 + [MVP list](mvp-list)
@@ -8,5 +10,5 @@ Welcome to the swell wiki!
 + [Routes](routes)
 + [Database Schema](database-schema)
 
-[Link](https://www.github.com)
+
 
