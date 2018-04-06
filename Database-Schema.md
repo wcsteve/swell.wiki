@@ -24,17 +24,11 @@
 |`user_id`      |	integer |	not null, indexed, foreign key|
 |`title`        | string        | not null|
 |`description`  | text        | not null|
-|`start_lat`     |	float   |	not null |
-|`start_lng`     |	float   |	not null |
-|`end_lat`     |	float   |	not null |
-|`end_lng`     |	float   |	not null |
 |`distance`     |	float   |	not null |
-|`distance_unit`     |	string   |	not null, default: "miles |
+|`distance_unit`     |	string   |	not null, default: "miles" |
 |`duration`     |	string |	not null|
 |`elevation_gain` |	string| 	not null|
-|`elevation_unit` |	string| 	not null|
-|`private` |	boolean| 	not null, default: false|
-|`mapped_route`| text | default: [], array: true|
+|`polyline`| text | not null|
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
 * `user_id` references `user`
