@@ -47,7 +47,7 @@
 |`title` | string| not null|
 |`route_id`| integer | not null, indexed, foreign key |
 |`activity_type` |	string |	not null|
-|`time` |	integer |	not null|
+|`time` |	string |	not null|
 |`created_at` |	datetime |	not null|
 |`updated_at`|	datetime |	not null|
 
